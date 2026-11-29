@@ -1,0 +1,211 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:05.057
+Xin chào. Video này hướng dẫn sử dụng Chat GPT và công cụ báo cáo để tạo trang
+
+00:00:05.057 --> 00:00:09.863
+cá nhân trên Git Hub, rồi cập nhật vào mỗi thứ Sáu. Ví dụ gồm ba nhiệm vụ:
+
+00:00:09.863 --> 00:00:14.670
+theo dõi kho mã nguồn, tìm hội thảo và tìm việc làm.
+
+00:00:16.250 --> 00:00:21.667
+Đây là trang báo cáo Phamicha, với ba mục ở bên trái. Người đọc có thể tìm kiếm,
+
+00:00:21.667 --> 00:00:27.083
+lọc và chuyển ngôn ngữ. Hình đang hiển thị được lấy từ báo cáo lưu trên máy. Ngày
+
+00:00:27.083 --> 00:00:32.500
+nguồn phải được giữ nguyên, không coi đây là thông tin vừa được xác minh hôm nay.
+
+00:00:34.250 --> 00:00:38.672
+Bước một, mở thư mục dự án Git Hub Report GUI trên máy. Trong thư mục weekly, mỗi
+
+00:00:38.672 --> 00:00:43.095
+tuần có một thư mục con, ví dụ w bốn tám. Đây là nơi lưu các báo cáo
+
+00:00:43.095 --> 00:00:47.518
+đầu vào. Thư mục outputs chứa bản tổng hợp do công cụ tạo ra. Giữ hai nơi này
+
+00:00:47.518 --> 00:00:51.940
+tách biệt.
+
+00:00:53.250 --> 00:00:58.030
+Bước hai, mở Chat GPT và bắt đầu cuộc trò chuyện. Đính kèm bản HTML và dữ liệu
+
+00:00:58.030 --> 00:01:02.810
+mẫu mới nhất, hoặc dán nội dung nếu phiên không hỗ trợ đính kèm. Sau đó gửi prompt
+
+00:01:02.810 --> 00:01:07.590
+trên màn hình. Yêu cầu giữ ba mục: kho mã nguồn Git Hub, hội thảo và việc làm;
+
+00:01:07.590 --> 00:01:12.370
+giữ song ngữ và định dạng dữ liệu của mẫu. Chỉ gửi đường dẫn ổ đĩa không giúp
+
+00:01:12.370 --> 00:01:17.150
+Chat GPT đọc được file trên máy.
+
+00:01:18.250 --> 00:01:23.465
+Bước ba, nhận toàn bộ mã HTML hoặc tải file được tạo. Lưu bằng mã hóa UTF tám,
+
+00:01:23.465 --> 00:01:28.680
+tên index chấm HTML. Tránh lưu nhầm thành file văn bản có đuôi TXT. Mở bằng Chrome hoặc
+
+00:01:28.680 --> 00:01:33.895
+Edge, kiểm tra ba mục và nút chuyển ngôn ngữ. Với trang Phamicha đã có, giữ nguyên trang
+
+00:01:33.895 --> 00:01:39.110
+chính.
+
+00:01:40.250 --> 00:01:45.895
+Bước bốn dành cho người chưa có trang. Đăng nhập Git Hub, chọn New repository và đúng tài
+
+00:01:45.895 --> 00:01:51.540
+khoản sở hữu. Đặt tên kho báo cáo. Với Git Hub Free Pages, dùng kho công khai. Chọn
+
+00:01:51.540 --> 00:01:57.185
+Add file, Upload files, tải index chấm HTML vào gốc kho rồi commit. Nếu nhánh được bảo vệ,
+
+00:01:57.185 --> 00:02:02.830
+tạo yêu cầu hợp nhất theo quyền của bạn.
+
+00:02:04.250 --> 00:02:10.147
+Bước năm, vào Settings rồi Pages. Chọn Deploy from a branch, nhánh main và thư mục root, sau
+
+00:02:10.147 --> 00:02:16.043
+đó Save. Chờ triển khai hoàn tất, bấm Visit site để mở trang báo cáo. Nếu đang dùng
+
+00:02:16.043 --> 00:02:21.940
+trang Phamicha, không cần bật lại Pages. Giữ cấu hình hiện có.
+
+00:02:23.250 --> 00:02:28.715
+Đến thứ Sáu, hãy chốt phạm vi trước khi tìm kiếm. Với kho mã nguồn, ghi từ khóa,
+
+00:02:28.715 --> 00:02:34.180
+số lượng và cách xếp hạng. Với hội thảo, ghi chuyên ngành, năm tổ chức và hình thức
+
+00:02:34.180 --> 00:02:39.645
+tham gia. Với việc làm, ghi vai trò, khu vực và điều kiện làm từ xa. Cung cấp
+
+00:02:39.645 --> 00:02:45.110
+thêm báo cáo tuần trước để Chat GPT có dữ liệu so sánh.
+
+00:02:46.250 --> 00:02:51.318
+Bước bảy, gửi prompt nghiên cứu tuần như trên màn hình. Điền tuần, ngày chốt và múi giờ
+
+00:02:51.318 --> 00:02:56.386
+thực tế. Yêu cầu Chat GPT mở nguồn chính thức, ghi đường dẫn, ngày kiểm tra và những
+
+00:02:56.386 --> 00:03:01.454
+thay đổi. Nếu phiên không truy cập web được, bạn tự mở nguồn rồi cung cấp nội dung.
+
+00:03:01.454 --> 00:03:06.522
+Tổng số sao hiện tại không phải tăng sao trong tuần. Muốn tính tăng sao, cần hai lần
+
+00:03:06.522 --> 00:03:11.590
+ghi nhận thật của cùng một kho mã nguồn.
+
+00:03:16.250 --> 00:03:20.912
+Bước tám, đọc lại kết quả nghiên cứu. Đối chiếu kho mã nguồn và thời điểm lấy số
+
+00:03:20.912 --> 00:03:25.575
+liệu. Với hội thảo, kiểm tra nguồn ban tổ chức, đúng năm và đúng hạn nộp. Với việc
+
+00:03:25.575 --> 00:03:30.238
+làm, mở tin tuyển chính thức. Thông tin chưa công bố phải ghi rõ, không tự điền phí,
+
+00:03:30.238 --> 00:03:34.900
+lương hoặc ngày giả.
+
+00:03:36.250 --> 00:03:41.174
+Bước chín, sau khi đã duyệt dữ liệu, yêu cầu Chat GPT xuất HTML theo mẫu tương thích
+
+00:03:41.174 --> 00:03:46.098
+với công cụ. Giữ đủ ba mảng events, jobs và github; giữ mã nhận diện, đường dẫn và
+
+00:03:46.098 --> 00:03:51.022
+ngày nguồn. Dữ liệu JSON phải được nhúng trong khối report data đúng định dạng. Với ngày và
+
+00:03:51.022 --> 00:03:55.946
+số chưa biết, dùng giá trị null. Không phải cứ có đuôi HTML là công cụ sẽ đọc
+
+00:03:55.946 --> 00:04:00.870
+được.
+
+00:04:02.250 --> 00:04:06.942
+Bước mười, tải hoặc lưu bản HTML mới vào đúng thư mục tuần, ví dụ weekly, w bốn
+
+00:04:06.942 --> 00:04:11.635
+tám. Có thể đặt tên file kèm năm và tuần để nhận diện. Mở lại file để kiểm
+
+00:04:11.635 --> 00:04:16.328
+tra dữ liệu đã được lưu. Không chỉ đổi tên file JSON thành HTML, và không xóa file
+
+00:04:16.328 --> 00:04:21.020
+nguồn.
+
+00:04:22.250 --> 00:04:27.848
+Bước mười một, mở file BAT của Git Hub Report GUI. Trong tab Weekly Report, bấm Choose folder
+
+00:04:27.848 --> 00:04:33.445
+và chọn thư mục tuần. Kiểm tra thư mục đầu ra. Chọn Move to backup để giữ bản
+
+00:04:33.445 --> 00:04:39.042
+trước, rồi bấm Process. Khi hoàn tất, bấm Open HTML. Process chạy offline, không tự tìm thông tin
+
+00:04:39.042 --> 00:04:44.640
+mới và không tự đăng lên mạng.
+
+00:04:46.250 --> 00:04:51.110
+Bước mười hai, kiểm tra trang tổng hợp vừa mở. Xem đủ ba nhóm, số lượng mục, đường
+
+00:04:51.110 --> 00:04:55.970
+dẫn nguồn, ngày kiểm tra và khả năng chuyển ngôn ngữ. Nếu tuần mới thiếu dữ liệu, công
+
+00:04:55.970 --> 00:05:00.830
+cụ có thể giữ lại mục cũ. Hãy nhận diện tuần nguồn, không coi các mục được giữ
+
+00:05:00.830 --> 00:05:05.690
+lại là kết quả nghiên cứu mới của tuần này.
+
+00:05:07.250 --> 00:05:13.298
+Bước mười ba, chuyển sang tab Git Hub Upload. Kiểm tra file đầu ra, kho phamicha gạch chéo
+
+00:05:13.298 --> 00:05:19.345
+phamicha reports, nhánh main và thư mục reports gạch chéo weekly. Kiểm tra tên tài khoản. Đăng nhập
+
+00:05:19.345 --> 00:05:25.392
+bằng phương thức mà công cụ hỗ trợ, rồi bấm Check account. Khi đúng tài khoản và có
+
+00:05:25.392 --> 00:05:31.440
+quyền ghi, bấm Upload. Không đưa token vào Chat GPT hoặc báo cáo.
+
+00:05:33.250 --> 00:05:37.522
+Bước mười bốn, bấm Open online report và kiểm tra đúng trang tuần. Sau commit, Pages vẫn có
+
+00:05:37.522 --> 00:05:41.795
+thể đang triển khai. Hãy xác nhận trạng thái Live và một thay đổi đã biết trên trang.
+
+00:05:41.795 --> 00:05:46.068
+Nếu cần xử lý lỗi, xem thông báo của công cụ và trạng thái triển khai trên Git
+
+00:05:46.068 --> 00:05:50.340
+Hub.
+
+00:05:51.250 --> 00:05:55.708
+Cuối cùng, gửi link tuần cùng ba dòng: đã hoàn thành gì, đang vướng gì và kế hoạch
+
+00:05:55.708 --> 00:06:00.165
+tuần tới. Trưởng nhóm cung cấp đủ báo cáo của năm người cho AI để so sánh với
+
+00:06:00.165 --> 00:06:04.622
+tuần trước. Mỗi kết luận cần có nguồn. Thiếu báo cáo phải ghi rõ; đề xuất của AI
+
+00:06:04.622 --> 00:06:09.080
+cần trưởng nhóm xác nhận.
+
+00:06:10.250 --> 00:06:15.960
+Mỗi thứ Sáu, lặp lại quy trình: tìm và kiểm tra, lưu HTML, Process rồi Upload. AI hỗ
+
+00:06:15.960 --> 00:06:21.670
+trợ; con người kiểm tra và chịu trách nhiệm về báo cáo.

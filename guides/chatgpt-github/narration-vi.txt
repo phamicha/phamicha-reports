@@ -1,0 +1,53 @@
+00:00:00.000
+Xin chào. Video này hướng dẫn sử dụng Chat GPT và công cụ báo cáo để tạo trang cá nhân trên Git Hub, rồi cập nhật vào mỗi thứ Sáu. Ví dụ gồm ba nhiệm vụ: theo dõi kho mã nguồn, tìm hội thảo và tìm việc làm.
+
+00:00:16.000
+Đây là trang báo cáo Phamicha, với ba mục ở bên trái. Người đọc có thể tìm kiếm, lọc và chuyển ngôn ngữ. Hình đang hiển thị được lấy từ báo cáo lưu trên máy. Ngày nguồn phải được giữ nguyên, không coi đây là thông tin vừa được xác minh hôm nay.
+
+00:00:34.000
+Bước một, mở thư mục dự án Git Hub Report GUI trên máy. Trong thư mục weekly, mỗi tuần có một thư mục con, ví dụ w bốn tám. Đây là nơi lưu các báo cáo đầu vào. Thư mục outputs chứa bản tổng hợp do công cụ tạo ra. Giữ hai nơi này tách biệt.
+
+00:00:53.000
+Bước hai, mở Chat GPT và bắt đầu cuộc trò chuyện. Đính kèm bản HTML và dữ liệu mẫu mới nhất, hoặc dán nội dung nếu phiên không hỗ trợ đính kèm. Sau đó gửi prompt trên màn hình. Yêu cầu giữ ba mục: kho mã nguồn Git Hub, hội thảo và việc làm; giữ song ngữ và định dạng dữ liệu của mẫu. Chỉ gửi đường dẫn ổ đĩa không giúp Chat GPT đọc được file trên máy.
+
+00:01:18.000
+Bước ba, nhận toàn bộ mã HTML hoặc tải file được tạo. Lưu bằng mã hóa UTF tám, tên index chấm HTML. Tránh lưu nhầm thành file văn bản có đuôi TXT. Mở bằng Chrome hoặc Edge, kiểm tra ba mục và nút chuyển ngôn ngữ. Với trang Phamicha đã có, giữ nguyên trang chính.
+
+00:01:40.000
+Bước bốn dành cho người chưa có trang. Đăng nhập Git Hub, chọn New repository và đúng tài khoản sở hữu. Đặt tên kho báo cáo. Với Git Hub Free Pages, dùng kho công khai. Chọn Add file, Upload files, tải index chấm HTML vào gốc kho rồi commit. Nếu nhánh được bảo vệ, tạo yêu cầu hợp nhất theo quyền của bạn.
+
+00:02:04.000
+Bước năm, vào Settings rồi Pages. Chọn Deploy from a branch, nhánh main và thư mục root, sau đó Save. Chờ triển khai hoàn tất, bấm Visit site để mở trang báo cáo. Nếu đang dùng trang Phamicha, không cần bật lại Pages. Giữ cấu hình hiện có.
+
+00:02:23.000
+Đến thứ Sáu, hãy chốt phạm vi trước khi tìm kiếm. Với kho mã nguồn, ghi từ khóa, số lượng và cách xếp hạng. Với hội thảo, ghi chuyên ngành, năm tổ chức và hình thức tham gia. Với việc làm, ghi vai trò, khu vực và điều kiện làm từ xa. Cung cấp thêm báo cáo tuần trước để Chat GPT có dữ liệu so sánh.
+
+00:02:46.000
+Bước bảy, gửi prompt nghiên cứu tuần như trên màn hình. Điền tuần, ngày chốt và múi giờ thực tế. Yêu cầu Chat GPT mở nguồn chính thức, ghi đường dẫn, ngày kiểm tra và những thay đổi. Nếu phiên không truy cập web được, bạn tự mở nguồn rồi cung cấp nội dung. Tổng số sao hiện tại không phải tăng sao trong tuần. Muốn tính tăng sao, cần hai lần ghi nhận thật của cùng một kho mã nguồn.
+
+00:03:16.000
+Bước tám, đọc lại kết quả nghiên cứu. Đối chiếu kho mã nguồn và thời điểm lấy số liệu. Với hội thảo, kiểm tra nguồn ban tổ chức, đúng năm và đúng hạn nộp. Với việc làm, mở tin tuyển chính thức. Thông tin chưa công bố phải ghi rõ, không tự điền phí, lương hoặc ngày giả.
+
+00:03:36.000
+Bước chín, sau khi đã duyệt dữ liệu, yêu cầu Chat GPT xuất HTML theo mẫu tương thích với công cụ. Giữ đủ ba mảng events, jobs và github; giữ mã nhận diện, đường dẫn và ngày nguồn. Dữ liệu JSON phải được nhúng trong khối report data đúng định dạng. Với ngày và số chưa biết, dùng giá trị null. Không phải cứ có đuôi HTML là công cụ sẽ đọc được.
+
+00:04:02.000
+Bước mười, tải hoặc lưu bản HTML mới vào đúng thư mục tuần, ví dụ weekly, w bốn tám. Có thể đặt tên file kèm năm và tuần để nhận diện. Mở lại file để kiểm tra dữ liệu đã được lưu. Không chỉ đổi tên file JSON thành HTML, và không xóa file nguồn.
+
+00:04:22.000
+Bước mười một, mở file BAT của Git Hub Report GUI. Trong tab Weekly Report, bấm Choose folder và chọn thư mục tuần. Kiểm tra thư mục đầu ra. Chọn Move to backup để giữ bản trước, rồi bấm Process. Khi hoàn tất, bấm Open HTML. Process chạy offline, không tự tìm thông tin mới và không tự đăng lên mạng.
+
+00:04:46.000
+Bước mười hai, kiểm tra trang tổng hợp vừa mở. Xem đủ ba nhóm, số lượng mục, đường dẫn nguồn, ngày kiểm tra và khả năng chuyển ngôn ngữ. Nếu tuần mới thiếu dữ liệu, công cụ có thể giữ lại mục cũ. Hãy nhận diện tuần nguồn, không coi các mục được giữ lại là kết quả nghiên cứu mới của tuần này.
+
+00:05:07.000
+Bước mười ba, chuyển sang tab Git Hub Upload. Kiểm tra file đầu ra, kho phamicha gạch chéo phamicha reports, nhánh main và thư mục reports gạch chéo weekly. Kiểm tra tên tài khoản. Đăng nhập bằng phương thức mà công cụ hỗ trợ, rồi bấm Check account. Khi đúng tài khoản và có quyền ghi, bấm Upload. Không đưa token vào Chat GPT hoặc báo cáo.
+
+00:05:33.000
+Bước mười bốn, bấm Open online report và kiểm tra đúng trang tuần. Sau commit, Pages vẫn có thể đang triển khai. Hãy xác nhận trạng thái Live và một thay đổi đã biết trên trang. Nếu cần xử lý lỗi, xem thông báo của công cụ và trạng thái triển khai trên Git Hub.
+
+00:05:51.000
+Cuối cùng, gửi link tuần cùng ba dòng: đã hoàn thành gì, đang vướng gì và kế hoạch tuần tới. Trưởng nhóm cung cấp đủ báo cáo của năm người cho AI để so sánh với tuần trước. Mỗi kết luận cần có nguồn. Thiếu báo cáo phải ghi rõ; đề xuất của AI cần trưởng nhóm xác nhận.
+
+00:06:10.000
+Mỗi thứ Sáu, lặp lại quy trình: tìm và kiểm tra, lưu HTML, Process rồi Upload. AI hỗ trợ; con người kiểm tra và chịu trách nhiệm về báo cáo.

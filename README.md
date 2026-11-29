@@ -8,6 +8,12 @@ This is the rendered website. The repository below stores the source files. You 
 
 Đây là trang web hiển thị báo cáo. Kho GitHub bên dưới chứa các file mã nguồn. Bạn cũng có thể tìm đường link ở **Settings → Pages → Visit site**.
 
+## 🎬 Video hướng dẫn ChatGPT và GUI — giọng đọc tiếng Việt
+
+[Xem video và hướng dẫn từng bước](https://phamicha.github.io/phamicha-reports/guides/chatgpt-github/) · [Tải video MP4](guides/chatgpt-github/video-vi.mp4) · [Bộ prompt thực hành](guides/chatgpt-github/prompts-vi.txt)
+
+Hướng dẫn tạo trang cá nhân và cập nhật mỗi thứ Sáu: nghiên cứu Top repo, hội thảo, việc làm bằng ChatGPT; lưu HTML đúng mẫu; GUI Process; kiểm tra rồi GitHub Upload. Video có giọng AI tiếng Việt, mục chọn theo thời gian và lời hướng dẫn. Ảnh dùng bản báo cáo đã lưu, không phải dữ liệu mới được xác minh.
+
 ## 📘 Create your own reports / Tự tạo báo cáo cho ngành khác
 
 **[English step-by-step guide](docs/CREATE_YOUR_REPORTS_EN.md)** · **[Hướng dẫn tiếng Việt](docs/CREATE_YOUR_REPORTS_VI.md)**

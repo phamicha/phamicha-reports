@@ -1,0 +1,85 @@
+HƯỚNG DẪN THỰC HÀNH CHATGPT → GITHUB REPORT GUI
+Ví dụ: phamicha/phamicha-reports. Mọi chỗ [ngoặc vuông] cần thay.
+Đây là hướng dẫn thao tác; không phải kết quả nghiên cứu mới.
+
+A. TẠO TRANG BAN ĐẦU — THỰC HIỆN MỘT LẦN
+Đính kèm HTML mẫu và JSON xuất từ báo cáo hiện có. Nếu không có chức năng
+đính kèm, dán nội dung file; chỉ gửi đường dẫn D: không cung cấp nội dung.
+
+Bạn hỗ trợ tôi tạo trang báo cáo cá nhân từ HTML/JSON mẫu đính kèm.
+Nhiệm vụ của tôi: (1) theo dõi Top repo GitHub, (2) tìm hội thảo thuộc
+[chuyên ngành] năm [năm], (3) tìm việc [vai trò] tại [khu vực].
+Giữ đủ ba mảng events, jobs, github và cấu trúc trường của mẫu.
+Giữ dữ liệu trong <script id="report-data" type="application/json">.
+Giữ EN/VN, các bộ lọc, nguồn, ngày kiểm tra, tải full HTML và JSON.
+Đổi tên cá nhân thành [tên]. Tạo bản khởi đầu trống cho người mới;
+không đổi nhãn dữ liệu của chuyên ngành cũ thành chuyên ngành mới.
+Nếu dùng trang phamicha đang có: bảo toàn nội dung và trang chính,
+không tự xóa hoặc thay toàn bộ hub.
+Trả HTML tự chứa UTF-8 và hướng dẫn lưu thành index.html.
+Chưa kết nối GitHub thì chỉ tạo nội dung, không nói đã đăng website.
+
+B. NGHIÊN CỨU VÀ CẬP NHẬT THỨ SÁU
+Tôi đính kèm báo cáo tuần trước và HTML/JSON mẫu mới nhất.
+Tuần báo cáo: [YYYY-Wxx]; ngày chốt: [YYYY-MM-DD, HH:mm, Asia/Taipei].
+Phạm vi repo: [từ khóa hoặc toàn GitHub], chọn [số lượng] theo tổng sao
+tại thời điểm chốt. Hội thảo: [chuyên ngành, năm, nước, online/hybrid].
+Việc làm: [chuyên ngành, vị trí, quốc gia, điều kiện remote].
+Hãy tìm thông tin hiện tại và mở nguồn chính thức. Nếu phiên không có
+công cụ truy cập web, báo rõ và đề nghị tôi cung cấp nguồn; không gọi dữ
+liệu cũ là kết quả tìm hôm nay.
+
+Repo: URL owner/repo, mô tả liên quan, sao/fork, license, snapshot_at,
+phương pháp chọn. Chỉ tính tăng sao khi có hai snapshot thật của cùng
+repo; ghi hai thời điểm và khoảng thời gian, không bịa tăng trưởng.
+Hội thảo: URL ban tổ chức/CFP, đúng kỳ/năm; hạn abstract, full paper,
+đăng ký tách riêng; phí, timezone, hình thức và ngày kiểm tra nguồn.
+Việc làm: URL tin tuyển chính thức, mã vị trí, tổ chức, nơi làm, điều kiện,
+lương theo đơn vị và kỳ, hạn nộp, trạng thái, ngày kiểm tra nguồn.
+
+Đối chiếu báo cáo trước: thêm mới, thay đổi, giữ, đóng/lưu trữ, chưa xác minh.
+Không coi lỗi truy cập là đã đóng. Chưa có phí/lương/ngày thì dùng null;
+không tự gán miễn phí hoặc giờ nửa đêm. Giữ nguồn và ngày thật, không đổi
+ngày kiểm tra nguồn chỉ vì tạo file hoặc dịch nội dung hôm nay.
+Trả dữ liệu có cấu trúc và nhật ký nguồn/thay đổi để tôi kiểm tra trước.
+
+C. XUẤT HTML ĐẦU VÀO CHO GUI
+Từ dữ liệu tôi vừa duyệt và mẫu HTML/JSON đính kèm, xuất một HTML UTF-8
+tương thích GitHub Report GUI hiện có, giữ nguyên schema của mẫu.
+Phải có script id="report-data", type="application/json" chứa JSON hợp lệ
+với đủ events, jobs, github; không dùng comment hay dấu phẩy cuối trong JSON.
+Giữ ID ổn định, nội dung EN/VN, URL và ngày nguồn. Không thêm dữ kiện.
+Không biến phần chưa xác minh thành đã xác minh. Ghi giới hạn kiểm tra.
+Trả toàn bộ HTML hoặc file tải xuống nếu phiên hỗ trợ. Không chỉ đổi đuôi
+file JSON thành .html. Tên gợi ý: phamicha_[YYYY-Wxx].html.
+Tôi sẽ lưu vào thư mục tuần, mở offline và dùng GUI Process để kiểm tra.
+Nếu không bảo đảm đúng schema, chỉ ra trường còn thiếu thay vì đoán.
+
+D. KIỂM TRA TRƯỚC KHI ĐĂNG
+So sánh HTML đầu vào mới với dữ liệu đã duyệt và báo cáo trước.
+Kiểm tra đủ 3 nhóm, ID chống trùng, nguồn, ngày, null và nhãn chưa xác minh.
+Chỉ ra mục mất, đổi hạn, thay trạng thái, dữ liệu tuần cũ đang được giữ.
+Không coi ngày build là ngày xác minh. Không đưa credential vào output.
+Trả checklist có vị trí lỗi. Chưa có bằng chứng thì không khẳng định đúng.
+
+E. TRƯỞNG NHÓM TỔNG HỢP 5 THÀNH VIÊN
+Tôi cung cấp 5 báo cáo của tuần [YYYY-Wxx], báo cáo trước và ba dòng
+tiến độ của từng người (đã làm, trở ngại, kế hoạch tiếp theo).
+Lập bảng: thành viên, nhiệm vụ, kết quả mới, thay đổi, bằng chứng URL/file,
+trở ngại, phụ thuộc, hành động đề xuất, người phụ trách và hạn dự kiến.
+Thiếu hoặc không đọc được báo cáo: ghi rõ; không suy từ dữ liệu tuần cũ.
+Tách thông tin do nguồn xác nhận khỏi đề xuất của AI. Không đánh giá hiệu
+suất chỉ bằng số repo, số hội thảo hoặc số việc làm tìm được.
+Kết thúc bằng các quyết định cần trưởng nhóm xác nhận.
+
+THAO TÁC GUI
+01 Weekly Report: Choose folder → weekly/wXX → Move to backup → Process
+→ Open HTML → kiểm tra nguồn, tuần và EN/VN.
+02 GitHub Upload: chọn outputs/wXX_index.html; repo phamicha/phamicha-reports;
+branch main; report folder reports/weekly; username phamicha.
+Đăng nhập theo gh/PAT trong GUI → Check account → Upload → Open online report.
+Đăng đúng reports/weekly/wXX/index.html, không thay root index.html của hub.
+Không chia sẻ token trong chat, HTML hoặc video. Không upload toàn bộ .venv.
+Process chạy offline, không tìm thông tin mới và không tự upload.
+Mẫu wXX hiện chưa tách năm trong đường dẫn; trước khi dùng qua năm khác,
+cần bổ sung/tổ chức theo năm để tránh ghi đè tuần cùng số.

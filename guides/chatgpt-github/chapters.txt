@@ -1,0 +1,18 @@
+00:00:00.000  ChatGPT → GUI → GitHub Pages
+00:00:16.000  Xem sản phẩm cần tạo
+00:00:34.000  1. Chuẩn bị thư mục làm việc
+00:00:53.000  2. Gửi mẫu và yêu cầu vào ChatGPT
+00:01:18.000  3. Lưu HTML và mở thử
+00:01:40.000  4. Tạo repository cho thành viên mới
+00:02:04.000  5. Bật GitHub Pages một lần
+00:02:23.000  6. Thứ Sáu: chốt phạm vi nghiên cứu
+00:02:46.000  7. Prompt nghiên cứu hằng tuần
+00:03:16.000  8. Kiểm tra trước khi xuất HTML
+00:03:36.000  9. Prompt xuất HTML tương thích GUI
+00:04:02.000  10. Lưu báo cáo vào đúng tuần
+00:04:22.000  11. GUI: chọn tuần → Process
+00:04:46.000  12. Kiểm tra bản GUI đã tổng hợp
+00:05:07.000  13. GUI: kiểm tra tài khoản → Upload
+00:05:33.000  14. Mở đúng trang tuần sau khi đăng
+00:05:51.000  15. Gửi kết quả cho trưởng nhóm
+00:06:10.000  Lặp lại vào mỗi thứ Sáu
