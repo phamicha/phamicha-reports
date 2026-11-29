@@ -8,6 +8,14 @@ This is the rendered website. The repository below stores the source files. You 
 
 Đây là trang web hiển thị báo cáo. Kho GitHub bên dưới chứa các file mã nguồn. Bạn cũng có thể tìm đường link ở **Settings → Pages → Visit site**.
 
+## 🤖 Tutorial Claude — team weekly progress (English video + subtitles)
+
+[Watch the tutorial](https://phamicha.github.io/phamicha-reports/guides/team-weekly/) · [Download MP4](guides/team-weekly/team-weekly-tutorial-en.mp4) · [Slides (English)](guides/team-weekly/AI_Team_Weekly_Progress_EN.pptx) · [Slides (Tiếng Việt)](guides/team-weekly/AI_Team_Weekly_Progress_VN.pptx)
+
+Every member gets tasks, shared or individual, and updates their own GitHub page with Claude every Friday. The leader's AI reads each member's page to see the team's progress. The guide covers creating the report folder, publishing it on GitHub Pages, the weekly prompts, and the leader roll-up.
+
+Mỗi thành viên được giao nhiệm vụ (chung hoặc riêng) và dùng Claude cập nhật trang GitHub cá nhân mỗi thứ Sáu. Leader chỉ cần dùng AI đọc trang của từng người là biết tiến độ nhóm. Video tiếng Anh có phụ đề, kèm slide EN/VN.
+
 ## 🎬 Video hướng dẫn ChatGPT và GUI — giọng đọc tiếng Việt
 
 [Xem video và hướng dẫn từng bước](https://phamicha.github.io/phamicha-reports/guides/chatgpt-github/) · [Tải video MP4](guides/chatgpt-github/video-vi.mp4) · [Bộ prompt thực hành](guides/chatgpt-github/prompts-vi.txt)
