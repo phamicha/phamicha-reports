@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Team Weekly Tutorial</title>
+<meta name="description" content="English video tutorial with subtitles: build a personal GitHub Pages report, update it every Friday with Claude, and let the leader's AI read every member's page to see team progress.">
+<style>
+:root{font:17px/1.65 Arial,sans-serif;color:#15233b;background:#f5f7f6}*{box-sizing:border-box}body{margin:0;background:#f5f7f6}a{color:#107d78;text-underline-offset:4px}header{background:#15233b;color:white;padding:44px max(24px,calc((100vw - 1120px)/2));}header a{color:#91ded0}header .eyebrow{color:#f5a000;font-weight:bold;letter-spacing:1px;font-size:13px;margin-top:18px}h1{font:700 clamp(30px,4.3vw,48px)/1.2 'Times New Roman',serif;max-width:900px;margin:12px 0 16px}header p{color:#d5e8e6;max-width:850px;margin-bottom:0}main{max-width:1168px;margin:auto;padding:32px 24px 56px}h2{font:700 30px/1.25 'Times New Roman',serif;margin:40px 0 18px}h3{margin:0 0 6px;font-size:19px}video{display:block;width:100%;aspect-ratio:16/9;background:#0b1729;border-radius:12px}.player{background:white;padding:12px;border:1px solid #d8e2df;border-radius:18px}.meta{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;color:#50635e;margin:10px 3px 0}.downloads{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}.downloads a{background:#107d78;color:white;padding:10px 17px;text-decoration:none;border-radius:7px}.downloads a.secondary{background:white;color:#107d78;border:1px solid #107d78}.notice{border-left:4px solid #f5a000;background:#fff5d6;padding:15px 19px;margin:20px 0}.chapters{display:grid;grid-template-columns:1fr 1fr;gap:0 25px}.chapters button{display:flex;gap:15px;padding:14px 0;background:transparent;border:0;border-bottom:1px solid #d5dfdb;text-align:left;font:inherit;color:#15233b;cursor:pointer}.chapters time{color:#107d78;font-weight:bold;font-variant-numeric:tabular-nums;min-width:50px}.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.flow div{background:white;border:1px solid #d8e2df;border-radius:14px;padding:18px}.flow b{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#107d78;color:white;margin-bottom:10px}.flow div:last-child b{background:#f5a000;color:#15233b}.flow p{margin:0;color:#465852;font-size:15px}table{width:100%;border-collapse:collapse;background:white;border:1px solid #d8e2df;border-radius:12px;overflow:hidden;font-size:15px}th,td{text-align:left;padding:11px 14px;border-bottom:1px solid #e3ebe8;vertical-align:top}th{background:#eef4f2;font-size:13px;letter-spacing:.5px;text-transform:uppercase;color:#50635e}td code{font-size:14px}.prompt{background:#15233b;color:#eef4f2;border-radius:12px;padding:16px 18px;margin:10px 0 22px;position:relative}.prompt pre{margin:0;padding-right:64px;white-space:pre-wrap;font:14px/1.6 Consolas,monospace}.prompt button{position:absolute;top:10px;right:10px;background:#f5a000;color:#15233b;border:0;border-radius:6px;padding:5px 11px;font:bold 13px Arial,sans-serif;cursor:pointer}ul.rules{padding-left:22px}ul.rules li{margin:6px 0}code{font-family:Consolas,monospace;overflow-wrap:anywhere}footer{margin-top:36px;border-top:1px solid #cfdad6;padding-top:20px;font-size:14px;color:#50635e}button:focus-visible,a:focus-visible{outline:3px solid #f5a000;outline-offset:4px}@media(max-width:800px){.flow{grid-template-columns:1fr 1fr}}@media(max-width:700px){.chapters,.flow{grid-template-columns:1fr}header{padding:30px 16px}.downloads a{width:100%;text-align:center}main{padding:24px 16px}h2{font-size:26px}table{font-size:14px}th,td{padding:9px 10px}}
+</style></head><body>
+<header><a href="../../">← Phamicha research reports</a>
+<div class="eyebrow">TEAM TUTORIAL · UPDATED 29 NOVEMBER 2026</div>
+<h1>Track team progress every week with Claude and GitHub Pages</h1>
+<p>Every member gets tasks, shared or individual, and updates their own GitHub page with AI every Friday. The leader doesn't chase anyone: the leader's AI reads each member's page and sees the team's progress.</p></header>
+<main>
+<section aria-label="Video tutorial" class="player"><video id="tutorial" controls playsinline preload="metadata" poster="poster.jpg"><source src="team-weekly-tutorial-en.mp4" type="video/mp4"><track kind="subtitles" src="subtitles-en.vtt" srclang="en" label="English">Your browser does not support video. <a href="team-weekly-tutorial-en.mp4">Download the MP4</a>.</video>
+<div class="meta"><span>06:09 · 1920 × 1080 · AI voice in English · English subtitles</span><span id="status" role="status">Press play to start</span></div></section>
+<div class="downloads"><a href="team-weekly-tutorial-en.mp4" download>Download video</a><a class="secondary" href="AI_Team_Weekly_Progress_EN.pptx" download>Slides (English, .pptx)</a><a class="secondary" href="AI_Team_Weekly_Progress_VN.pptx" download>Slides (Vietnamese, .pptx)</a><a class="secondary" href="subtitles-en.vtt" download>Subtitles (.vtt)</a></div>
+<p class="notice"><strong>Note:</strong> the progress chart in chapter 9 uses illustrative numbers. The report pages, the repository and the GitHub Report GUI shown in the video are real.</p>
+
+<h2>Chapters</h2>
+<div class="chapters" id="chapters">
+<button data-t="0"><time>00:00</time>Introduction: two parts</button>
+<button data-t="25"><time>00:25</time>Goal: one folder, one fixed link</button>
+<button data-t="57"><time>00:57</time>Step 1.1: ask Claude for a report folder</button>
+<button data-t="98"><time>01:38</time>Step 1.2: upload to GitHub, turn on Pages</button>
+<button data-t="134"><time>02:14</time>Result: two real report pages</button>
+<button data-t="171"><time>02:51</time>The weekly workflow</button>
+<button data-t="227"><time>03:47</time>Friday: members update with Claude</button>
+<button data-t="270"><time>04:30</time>Leader: the AI reads member pages</button>
+<button data-t="310"><time>05:10</time>Track progress over time</button>
+<button data-t="340"><time>05:40</time>Ground rules and next steps</button>
+</div>
+
+<h2>The workflow</h2>
+<div class="flow">
+<div><b>1</b><h3>Assign tasks</h3><p>Each member gets tasks, shared or individual. Each task is one tab on the member's page.</p></div>
+<div><b>2</b><h3>Self-update</h3><p>Every Friday before 17:00, each member updates their own page with Claude or ChatGPT.</p></div>
+<div><b>3</b><h3>Leader's AI reads</h3><p>The leader's AI reads every member page. No messages, no chasing people.</p></div>
+<div><b>4</b><h3>Team progress</h3><p>One weekly team report, reviewed in a 15-minute meeting on Monday.</p></div>
+</div>
+
+<h2>Example assignments</h2>
+<table>
+<thead><tr><th>Member</th><th>Type</th><th>Tasks</th><th>Page</th></tr></thead>
+<tbody>
+<tr><td>Phamicha</td><td>Shared</td><td>Conferences · top GitHub repos · jobs (geomatics)</td><td><a href="../../"><code>phamicha.github.io/phamicha-reports</code></a></td></tr>
+<tr><td>Truong</td><td>Shared</td><td>Same three tasks (wastewater, algae)</td><td><a href="https://ttttrinh-ncku.github.io/lab-radar/"><code>ttttrinh-ncku.github.io/lab-radar</code></a></td></tr>
+<tr><td>Members C, D</td><td>Individual</td><td>Own tasks, e.g. experiments, paper writing</td><td>Each member's own page</td></tr>
+<tr><td>Leader</td><td>—</td><td>Asks AI to read the pages above</td><td>Weekly team report</td></tr>
+</tbody></table>
+
+<h2>Copyable prompts</h2>
+<h3>Step 1 · Create the report folder</h3>
+<div class="prompt"><button type="button">Copy</button><pre>Create a personal report folder for GitHub Pages: a self-contained index.html (EN/VN, filters, CSV/JSON export), data.json, .nojekyll, README.
+
+Use only the data I attach. If something is missing, write "not verified". Never guess.</pre></div>
+<h3>Every Friday · Member update</h3>
+<div class="prompt"><button type="button">Copy</button><pre>Attached is my latest data.json. Update week W48: top GitHub repos, 2027 field conferences, jobs.
+
+Open official sources and log check dates; if unknown, write "not verified". Keep old items, flag new ones. Return the full HTML + JSON.</pre></div>
+<h3>Friday evening · Leader roll-up</h3>
+<div class="prompt"><button type="button">Copy</button><pre>Read these member pages:
+https://phamicha.github.io/phamicha-reports/
+https://ttttrinh-ncku.github.io/lab-radar/
+
+For each member: task, what's new vs. last week (attached), % done, blockers. Use only what the pages show; flag who hasn't updated.</pre></div>
+
+<h2>Ground rules</h2>
+<ul class="rules">
+<li>AI formats, never invents: keep dates and sources.</li>
+<li>A human reviews everything before it is posted.</li>
+<li>Never paste tokens or passwords into an AI chat.</li>
+<li>One template, one Friday deadline, weekly folders named by ISO week: <code>w47</code>, <code>w48</code>…</li>
+</ul>
+<footer>Narration uses a synthetic English voice. <a href="../../">Back to the reports</a> · <a href="../chatgpt-github/">Video guide (Vietnamese)</a></footer>
+</main>
+<script>
+(function(){
+  var v=document.getElementById('tutorial'),st=document.getElementById('status');
+  document.querySelectorAll('#chapters button').forEach(function(b){
+    b.addEventListener('click',function(){v.currentTime=+b.dataset.t;v.play();st.textContent='Playing from '+b.querySelector('time').textContent;});
+  });
+  v.addEventListener('pause',function(){st.textContent='Paused';});
+  v.addEventListener('play',function(){if(st.textContent.indexOf('Playing')<0)st.textContent='Playing';});
+  document.querySelectorAll('.prompt button').forEach(function(b){
+    b.addEventListener('click',function(){
+      var t=b.nextElementSibling.textContent;
+      (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1500);},function(){b.textContent='Select text';});
+    });
+  });
+})();
+</script>
+</body></html>

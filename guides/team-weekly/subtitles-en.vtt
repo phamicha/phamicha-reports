@@ -1,0 +1,240 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:08.890
+Welcome. In this short tutorial, I'll show how our team uses Claude to track everyone's
+progress, once a week.
+
+2
+00:00:09.040 --> 00:00:11.164
+There are two parts.
+
+3
+00:00:11.314 --> 00:00:16.333
+Part one: turn a folder into a personal report page on GitHub.
+
+4
+00:00:16.484 --> 00:00:24.708
+Part two: the weekly workflow. Everyone updates their own page, and the leader's AI reads
+those pages.
+
+5
+00:00:25.558 --> 00:00:31.822
+The goal of part one is simple: every member gets one fixed link that the whole team can
+open.
+
+6
+00:00:31.972 --> 00:00:39.547
+A folder on your computer goes into a GitHub repository. GitHub Pages then publishes it as
+a website.
+
+7
+00:00:39.697 --> 00:00:43.207
+Be careful with three addresses that look similar.
+
+8
+00:00:43.357 --> 00:00:50.521
+A local file is only visible to you. A github.com link with /blob/ shows source code.
+
+9
+00:00:50.671 --> 00:00:56.491
+The github.io link is the real report page. That's the one you share.
+
+10
+00:00:57.341 --> 00:01:02.630
+Step 1.1: ask Claude to create a standard report folder.
+
+11
+00:01:02.780 --> 00:01:12.330
+On the left is the real structure of my repository. index.html is the page, and data.json holds
+the data.
+
+12
+00:01:12.480 --> 00:01:22.044
+There is also a template, a small build script, a .nojekyll file, and a README. A weekly folder
+is added each week.
+
+13
+00:01:22.194 --> 00:01:30.288
+On the right is the prompt. Ask for a self-contained page in English and Vietnamese, with
+filters and export.
+
+14
+00:01:30.438 --> 00:01:37.928
+Most important: tell Claude to use only the data you attach, and to write "not verified"
+instead of guessing.
+
+15
+00:01:38.778 --> 00:01:42.813
+Step 1.2: put the folder on GitHub.
+
+16
+00:01:42.962 --> 00:01:49.452
+Create a public repository, then upload the files with Add file, or with git push.
+
+17
+00:01:49.602 --> 00:01:52.632
+On the right is my real repository.
+
+18
+00:01:52.782 --> 00:01:59.661
+Next, open Settings, then Pages, and deploy from the main branch, root folder.
+
+19
+00:01:59.811 --> 00:02:04.296
+Wait a minute or two, then open your github.io link.
+
+20
+00:02:04.446 --> 00:02:09.330
+If you get stuck, send Claude a screenshot and ask what's wrong.
+
+21
+00:02:09.480 --> 00:02:13.914
+But never paste a GitHub token or password into an AI chat.
+
+22
+00:02:14.765 --> 00:02:18.844
+Here is the result: two real pages from our team.
+
+23
+00:02:18.994 --> 00:02:26.908
+On the left is my page, on geomatics: conferences, APAC jobs, and top GitHub repositories.
+
+24
+00:02:27.059 --> 00:02:36.248
+On the right is Truong's Lab Radar, on wastewater and algae: 15 conferences and 1508
+repositories.
+
+25
+00:02:36.398 --> 00:02:44.858
+Different fields, same idea: one fixed link, filters, export, and a source date on every entry.
+
+26
+00:02:45.008 --> 00:02:50.942
+Every team member builds a page like this. That's the foundation for part two.
+
+27
+00:02:51.792 --> 00:02:55.956
+This is the heart of part two: a four-step workflow.
+
+28
+00:02:56.107 --> 00:03:03.571
+Step one: every member is assigned tasks. A task can be shared, or individual.
+
+29
+00:03:03.721 --> 00:03:12.521
+For example, Truong and I share the same three tasks: conferences, top GitHub repositories,
+and jobs.
+
+30
+00:03:12.671 --> 00:03:19.245
+But each of us works in our own field: geomatics for me, wastewater and algae for Truong.
+
+31
+00:03:19.395 --> 00:03:25.800
+Members C and D have their own individual tasks, such as experiments or paper writing.
+
+32
+00:03:25.950 --> 00:03:32.534
+Step two: every Friday, each member uses AI to update results on their own page.
+
+33
+00:03:32.684 --> 00:03:40.049
+Step three: the leader doesn't chase anyone. The leader's AI simply reads every member's
+page.
+
+34
+00:03:40.199 --> 00:03:46.963
+Step four: that gives the team progress report, reviewed in a 15-minute meeting on
+Monday.
+
+35
+00:03:47.813 --> 00:03:53.892
+Here's step two in detail: on Friday, I update my three tasks with Claude.
+
+36
+00:03:54.043 --> 00:04:00.052
+First, attach my latest index.html and data.json.
+
+37
+00:04:00.202 --> 00:04:05.747
+Claude does not remember last week, so always attach the newest files.
+
+38
+00:04:05.897 --> 00:04:15.446
+Second, paste the weekly prompt: update repos, conferences and jobs, open official
+sources, and log check dates.
+
+39
+00:04:15.596 --> 00:04:22.376
+Claude should keep old items, flag new ones, and return the full HTML and JSON.
+
+40
+00:04:22.526 --> 00:04:29.830
+Third, read the result carefully, fix anything wrong, then save it to this week's folder and
+upload it.
+
+41
+00:04:30.680 --> 00:04:34.440
+Step three is the leader's part, and it's light.
+
+42
+00:04:34.590 --> 00:04:42.429
+The leader gives the AI the list of member pages, like mine and Truong's Lab Radar, plus last
+week's report.
+
+43
+00:04:42.579 --> 00:04:50.438
+For each member, the AI summarizes the task, what's new, the percent done, and any
+blockers.
+
+44
+00:04:50.588 --> 00:04:55.963
+It uses only what the pages show, and it flags anyone who hasn't updated.
+
+45
+00:04:56.113 --> 00:05:01.692
+To merge and publish the weekly report, I use the GitHub Report GUI that I built.
+
+46
+00:05:01.842 --> 00:05:09.322
+Put the week's files in the weekly\w48 folder, press Process, then Upload to GitHub.
+
+47
+00:05:10.172 --> 00:05:16.141
+Because every week is saved on GitHub, the leader can ask Claude to compare the weeks.
+
+48
+00:05:16.292 --> 00:05:24.751
+For example: compare weeks 45 to 48. Who is slowing down, and whose blockers keep
+repeating?
+
+49
+00:05:24.901 --> 00:05:31.766
+In this chart, with illustrative numbers, member D has been flat at 40% for three weeks.
+
+50
+00:05:31.916 --> 00:05:39.375
+That's a signal to raise it in Monday's meeting. AI spots it early. People make the decision.
+
+51
+00:05:40.225 --> 00:05:43.480
+To wrap up, four ground rules.
+
+52
+00:05:43.630 --> 00:05:50.419
+AI formats, but never invents. A human reviews everything before it is posted.
+
+53
+00:05:50.569 --> 00:05:57.974
+Never paste tokens or passwords into an AI chat. And keep one template and one Friday
+deadline.
+
+54
+00:05:58.124 --> 00:06:05.943
+Next, we'll pilot this with all five members for four weeks, add a Friday reminder, and a
+trend chart.
+
+55
+00:06:06.093 --> 00:06:08.192
+Thanks for watching.
